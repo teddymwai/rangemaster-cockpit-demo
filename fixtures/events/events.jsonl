@@ -1,0 +1,22 @@
+{"seq": 1, "ts": "2026-11-18T20:00:00.000Z", "event": "run_started", "run_id": "run_demo_20261118_200000", "deployment": "mock-staging-alpha", "total_suites": 6}
+{"seq": 2, "ts": "2026-11-18T20:00:00.500Z", "event": "suite_started", "suite": "AUTH-01", "title": "Session Lifecycle & Token Exchange"}
+{"seq": 3, "ts": "2026-11-18T20:00:01.800Z", "event": "step_passed", "suite": "AUTH-01", "step": "Cookie jar mounted and clean"}
+{"seq": 4, "ts": "2026-11-18T20:00:03.200Z", "event": "step_passed", "suite": "AUTH-01", "step": "Token exchange signature validated"}
+{"seq": 5, "ts": "2026-11-18T20:00:04.500Z", "event": "suite_completed", "suite": "AUTH-01", "status": "passed", "duration_ms": 4500}
+{"seq": 6, "ts": "2026-11-18T20:00:05.000Z", "event": "suite_started", "suite": "CAT-01", "title": "Asset Catalog Ingestion & Search"}
+{"seq": 7, "ts": "2026-11-18T20:00:07.100Z", "event": "step_passed", "suite": "CAT-01", "step": "Ingested 50 mock scenarios"}
+{"seq": 8, "ts": "2026-11-18T20:00:09.500Z", "event": "step_passed", "suite": "CAT-01", "step": "Full-text index query resolved in 18ms"}
+{"seq": 9, "ts": "2026-11-18T20:00:11.200Z", "event": "suite_completed", "suite": "CAT-01", "status": "passed", "duration_ms": 6200}
+{"seq": 10, "ts": "2026-11-18T20:00:11.700Z", "event": "suite_started", "suite": "HAR-01", "title": "Wire Archive OpenAPI Contract Enforcement"}
+{"seq": 11, "ts": "2026-11-18T20:00:13.400Z", "event": "step_passed", "suite": "HAR-01", "step": "Wire contracts strictly match OpenAPI 3.1"}
+{"seq": 12, "ts": "2026-11-18T20:00:15.600Z", "event": "suite_completed", "suite": "HAR-01", "status": "passed", "duration_ms": 3900}
+{"seq": 13, "ts": "2026-11-18T20:00:16.000Z", "event": "suite_started", "suite": "EV-01", "title": "Multiplayer Exercise Lobby Provisioning"}
+{"seq": 14, "ts": "2026-11-18T20:00:20.100Z", "event": "step_passed", "suite": "EV-01", "step": "Lobby provisioned HTTP 201 Created"}
+{"seq": 15, "ts": "2026-11-18T20:00:24.100Z", "event": "suite_completed", "suite": "EV-01", "status": "passed", "duration_ms": 8100}
+{"seq": 16, "ts": "2026-11-18T20:00:24.500Z", "event": "suite_started", "suite": "TM-01", "title": "Team Lifecycle & Captaincy Transfer"}
+{"seq": 17, "ts": "2026-11-18T20:00:28.000Z", "event": "step_passed", "suite": "TM-01", "step": "3 isolated browser contexts synchronized"}
+{"seq": 18, "ts": "2026-11-18T20:00:31.900Z", "event": "suite_completed", "suite": "TM-01", "status": "passed", "duration_ms": 7400}
+{"seq": 19, "ts": "2026-11-18T20:00:32.400Z", "event": "suite_started", "suite": "INF-01", "title": "Cloud Infrastructure Stack Boot & L3 Reachability"}
+{"seq": 20, "ts": "2026-11-18T20:00:40.200Z", "event": "step_passed", "suite": "INF-01", "step": "Topology provisioned, VPN gateway active"}
+{"seq": 21, "ts": "2026-11-18T20:00:47.200Z", "event": "suite_completed", "suite": "INF-01", "status": "passed", "duration_ms": 14800}
+{"seq": 22, "ts": "2026-11-18T20:00:48.000Z", "event": "run_completed", "run_id": "run_demo_20261118_200000", "passed": 6, "failed": 0, "skipped": 0, "total_duration_ms": 48000}

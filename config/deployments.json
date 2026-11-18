@@ -1,0 +1,74 @@
+{
+  "default_deployment": "mock-staging-alpha",
+  "deployments": {
+    "mock-staging-alpha": {
+      "base_domain": "example-range.local",
+      "alias": "*.example-range.local",
+      "app_url": "https://app.example-range.local",
+      "api_url": "https://api.example-range.local",
+      "cdn_url": "https://cdn.example-range.local",
+      "stream_url": "https://stream.example-range.local",
+      "scenariocomposer_url": "https://composer.example-range.local",
+      "admin_url": "https://admin.example-range.local",
+      "registry_url": "https://registry.example-range.local",
+      "services": {
+        "app": "https://app.example-range.local",
+        "api": "https://api.example-range.local",
+        "composer": "https://composer.example-range.local",
+        "admin": "https://admin.example-range.local",
+        "registry": "https://registry.example-range.local",
+        "stream": "https://stream.example-range.local",
+        "cdn": "https://cdn.example-range.local"
+      },
+      "cookie_domain": ".example-range.local",
+      "description": "Synthetic Staging Cluster Alpha",
+      "read_only": false
+    },
+    "synthetic-sandbox": {
+      "base_domain": "sandbox.local",
+      "alias": "*.sandbox.local",
+      "app_url": "https://app.sandbox.local",
+      "api_url": "https://api.sandbox.local",
+      "cdn_url": "https://cdn.sandbox.local",
+      "stream_url": "https://stream.sandbox.local",
+      "scenariocomposer_url": "https://composer.sandbox.local",
+      "admin_url": "https://admin.sandbox.local",
+      "registry_url": "https://registry.sandbox.local",
+      "services": {
+        "app": "https://app.sandbox.local",
+        "api": "https://api.sandbox.local",
+        "composer": "https://composer.sandbox.local",
+        "admin": "https://admin.sandbox.local",
+        "registry": "https://registry.sandbox.local",
+        "stream": "https://stream.sandbox.local",
+        "cdn": "https://cdn.sandbox.local"
+      },
+      "cookie_domain": ".sandbox.local",
+      "description": "Isolated Container Developer Sandbox",
+      "read_only": false
+    },
+    "demo-range-eu": {
+      "base_domain": "eu-demo.example-range.local",
+      "alias": "*.eu-demo.example-range.local",
+      "app_url": "https://app.eu-demo.example-range.local",
+      "api_url": "https://api.eu-demo.example-range.local",
+      "cdn_url": "https://cdn.eu-demo.example-range.local",
+      "stream_url": "https://stream.eu-demo.example-range.local",
+      "scenariocomposer_url": "https://composer.eu-demo.example-range.local",
+      "admin_url": "https://admin.eu-demo.example-range.local",
+      "registry_url": "https://registry.eu-demo.example-range.local",
+      "services": {
+        "app": "https://app.eu-demo.example-range.local",
+        "api": "https://api.eu-demo.example-range.local",
+        "composer": "https://composer.eu-demo.example-range.local",
+        "admin": "https://admin.eu-demo.example-range.local",
+        "registry": "https://registry.eu-demo.example-range.local",
+        "stream": "https://stream.eu-demo.example-range.local",
+        "cdn": "https://cdn.eu-demo.example-range.local"
+      },
+      "cookie_domain": ".eu-demo.example-range.local",
+      "description": "European Regional Demonstration Range (Certified Read-Only)",
+      "read_only": true
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "active_environment": "mock-staging-alpha",
+  "environments": {
+    "mock-staging-alpha": {
+      "base_domain": "example-range.local",
+      "app_url": "https://app.example-range.local",
+      "api_url": "https://api.example-range.local",
+      "read_only": false,
+      "allowed_methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS", "HEAD"],
+      "allowed_domains": [
+        "app.example-range.local",
+        "api.example-range.local",
+        "composer.example-range.local",
+        "admin.example-range.local"
+      ]
+    },
+    "synthetic-sandbox": {
+      "base_domain": "sandbox.local",
+      "app_url": "https://app.sandbox.local",
+      "api_url": "https://api.sandbox.local",
+      "read_only": false,
+      "allowed_methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS", "HEAD"],
+      "allowed_domains": [
+        "app.sandbox.local",
+        "api.sandbox.local"
+      ]
+    },
+    "demo-range-eu": {
+      "base_domain": "eu-demo.example-range.local",
+      "app_url": "https://app.eu-demo.example-range.local",
+      "api_url": "https://api.eu-demo.example-range.local",
+      "read_only": true,
+      "allowed_methods": ["GET", "OPTIONS", "HEAD"],
+      "allowed_domains": [
+        "app.eu-demo.example-range.local",
+        "api.eu-demo.example-range.local"
+      ]
+    }
+  },
+  "sla_thresholds": {
+    "api_p95_ms": 250,
+    "ui_tti_ms": 1200,
+    "vpn_handshake_timeout_s": 15
+  }
+}
