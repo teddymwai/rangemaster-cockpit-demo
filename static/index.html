@@ -455,6 +455,100 @@
       padding: 3px 10px;
       border-radius: var(--radius-capsule);
     }
+
+    /* Canonical Ecosystem Footer */
+    footer.site-footer {
+      max-width: 1392px;
+      margin: 8px auto 32px;
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    @media (max-width: 1440px) {
+      footer.site-footer {
+        margin: 8px 24px 32px;
+      }
+    }
+    .ecosystem-referrer {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .ecosystem-eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .ecosystem-strip,
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    a.hig-capsule-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0 16px;
+      border-radius: var(--radius-capsule);
+      border: 1px solid var(--border);
+      background: var(--surface-raised);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 120ms cubic-bezier(0.2, 0, 0, 1), border-color 150ms ease, color 150ms ease;
+    }
+    a.hig-capsule-link.compact {
+      min-height: 36px;
+      padding: 0 12px;
+      font-weight: 500;
+    }
+    a.hig-capsule-link.compact::after {
+      content: "";
+      position: absolute;
+      inset: -4px 0;
+      min-height: 44px;
+    }
+    a.hig-capsule-link:hover {
+      border-color: var(--border-accent);
+      color: var(--text-main);
+    }
+    a.hig-capsule-link:active { transform: scale(0.97); }
+    a.hig-capsule-link:focus-visible {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px var(--gold);
+      outline: none;
+    }
+    a.hig-capsule-link svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      color: var(--text-muted);
+    }
+    .footer-legal-row {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
   </style>
 </head>
 <body>
@@ -588,6 +682,38 @@
     </aside>
   </main>
 
+  <footer class="site-footer">
+    <section class="ecosystem-referrer" aria-label="More from TedCraft and Edulis SSH">
+      <div class="ecosystem-eyebrow">MORE FROM TEDCRAFT &amp; EDULIS SSH</div>
+      <nav class="ecosystem-strip" aria-label="TedCraft and Edulis ecosystem links">
+        <a class="hig-capsule-link compact" href="https://tedcraft.dev/" target="_blank" rel="noopener noreferrer">tedcraft.dev</a>
+        <a class="hig-capsule-link compact" href="https://blog.tedcraft.dev/" target="_blank" rel="noopener noreferrer">blog.tedcraft.dev</a>
+        <a class="hig-capsule-link compact" href="https://teddymwai.github.io/unnest-studio/" target="_blank" rel="noopener noreferrer">UnnestStudio</a>
+        <a class="hig-capsule-link compact" href="https://teddymwai.github.io/nice-framework-mapper/" target="_blank" rel="noopener noreferrer">NICE Competence Mapper</a>
+        <a class="hig-capsule-link compact" href="https://tedcraft.dev/works/" target="_blank" rel="noopener noreferrer">Works Catalogue</a>
+        <a class="hig-capsule-link compact" href="https://tedcraft.dev/works/rangemaster-cockpit" target="_blank" rel="noopener noreferrer">Case Study</a>
+      </nav>
+    </section>
+    <div class="footer-legal-row">
+      <span>Copyright &copy; 2026 Ted Mwai &middot; TedCraft, a publication of Edulis Secure Systems Hub Limited</span>
+      <nav class="social-links" aria-label="Author links">
+        <a class="hig-capsule-link" href="https://github.com/teddymwai" target="_blank" rel="noopener noreferrer" aria-label="Ted Mwai on GitHub">
+          <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="hig-capsule-link" href="https://www.linkedin.com/in/teddymwai/" target="_blank" rel="noopener noreferrer" aria-label="Ted Mwai on LinkedIn">
+          <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.92 0 1.66-.74 1.66-1.66 0-.91-.74-1.65-1.66-1.65-.92 0-1.66.74-1.66 1.65 0 .92.74 1.66 1.66 1.66m1.39 9.74v-8.37H5.07v8.37h2.78z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a class="hig-capsule-link" href="https://gitlab.com/teddymwai" target="_blank" rel="noopener noreferrer" aria-label="Ted Mwai on GitLab">
+          <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="m22.68 10.05-1.12-3.46a1.36 1.36 0 0 0-2.58-.08l-1.9 5.84H6.92l-1.9-5.84a1.36 1.36 0 0 0-2.58.08L1.32 10.05a1.88 1.88 0 0 0 .68 2.1l9.64 7a.75.75 0 0 0 .88 0l9.64-7a1.88 1.88 0 0 0 .52-2.1z"/></svg>
+          <span>GitLab</span>
+        </a>
+      </nav>
+      <span style="font-family:var(--font-mono, ui-monospace, monospace); font-size:11px; letter-spacing:0.06em;">DOSSIER-RMC // ESSH</span>
+    </div>
+  </footer>
+
   <script>
     // Embedded Synthetic Suite Catalog (Client-Side Standalone Fallback)
     const CATALOG = {
@@ -610,7 +736,7 @@
 
     function renderSuites() {
       const container = document.getElementById("domains-container");
-      container.innerHTML = "";
+      container.replaceChildren();
 
       const suites = Object.values(CATALOG).filter(s => {
         if (s.portal !== state.portal) return false;
@@ -632,23 +758,36 @@
       });
 
       if (Object.keys(domains).length === 0) {
-        container.innerHTML = `<div style="padding: 40px; text-align: center; color: var(--text-muted);">No suites match current filters.</div>`;
+        const emptyMsg = document.createElement("div");
+        emptyMsg.style.cssText = "padding: 40px; text-align: center; color: var(--text-muted);";
+        emptyMsg.textContent = "No suites match current filters.";
+        container.replaceChildren(emptyMsg);
         return;
       }
 
       for (const [domainName, domainSuites] of Object.entries(domains)) {
         const card = document.createElement("div");
         card.className = "domain-card";
-        
+
         const header = document.createElement("div");
         header.className = "domain-header";
-        header.innerHTML = `
-          <div class="domain-title-group">
-            <span class="ms" style="color: var(--gold); font-size: 16px;">layers</span>
-            <span class="domain-title">${domainName}</span>
-          </div>
-          <span class="brand-stamp">${domainSuites.length} suites</span>
-        `;
+
+        const titleGroup = document.createElement("div");
+        titleGroup.className = "domain-title-group";
+        const icon = document.createElement("span");
+        icon.className = "ms";
+        icon.style.cssText = "color: var(--gold); font-size: 16px;";
+        icon.setAttribute("aria-hidden", "true");
+        icon.textContent = "layers";
+        const titleSpan = document.createElement("span");
+        titleSpan.className = "domain-title";
+        titleSpan.textContent = domainName;
+        titleGroup.append(icon, titleSpan);
+
+        const countStamp = document.createElement("span");
+        countStamp.className = "brand-stamp";
+        countStamp.textContent = `${domainSuites.length} suites`;
+        header.append(titleGroup, countStamp);
         card.appendChild(header);
 
         const list = document.createElement("div");
@@ -659,24 +798,41 @@
           row.className = "suite-row";
           const isChecked = state.selected.has(s.code);
 
-          row.innerHTML = `
-            <div class="suite-info">
-              <input type="checkbox" ${isChecked ? "checked" : ""} data-code="${s.code}" style="accent-color: var(--gold); cursor: pointer;">
-              <span class="suite-code">${s.code}</span>
-              <div>
-                <span class="suite-name">${s.title}</span>
-                <span class="suite-contract">${s.contract}</span>
-              </div>
-            </div>
-            <span class="badge-verdict verdict-passed" id="verdict-${s.code}">PASSED · ${(s.duration_ms / 1000).toFixed(1)}s</span>
-          `;
-
-          row.querySelector("input").onchange = (e) => {
+          const info = document.createElement("div");
+          info.className = "suite-info";
+          const checkbox = document.createElement("input");
+          checkbox.type = "checkbox";
+          checkbox.checked = isChecked;
+          checkbox.dataset.code = s.code;
+          checkbox.setAttribute("aria-label", `Select suite ${s.code}: ${s.title}`);
+          checkbox.style.cssText = "accent-color: var(--gold); cursor: pointer;";
+          checkbox.onchange = (e) => {
             if (e.target.checked) state.selected.add(s.code);
             else state.selected.delete(s.code);
             updateSelectionCounter();
           };
 
+          const codeSpan = document.createElement("span");
+          codeSpan.className = "suite-code";
+          codeSpan.textContent = s.code;
+
+          const textWrap = document.createElement("div");
+          const nameSpan = document.createElement("span");
+          nameSpan.className = "suite-name";
+          nameSpan.textContent = s.title;
+          const contractSpan = document.createElement("span");
+          contractSpan.className = "suite-contract";
+          contractSpan.textContent = s.contract;
+          textWrap.append(nameSpan, contractSpan);
+
+          info.append(checkbox, codeSpan, textWrap);
+
+          const verdictSpan = document.createElement("span");
+          verdictSpan.className = "badge-verdict verdict-passed";
+          verdictSpan.id = `verdict-${s.code}`;
+          verdictSpan.textContent = `PASSED · ${(s.duration_ms / 1000).toFixed(1)}s`;
+
+          row.append(info, verdictSpan);
           list.appendChild(row);
         });
 
@@ -698,7 +854,13 @@
       const row = document.createElement("div");
       row.className = "log-line";
       const cls = type === "ok" ? "log-ok" : type === "run" ? "log-run" : "";
-      row.innerHTML = `<span class="log-ts">${ts}</span><span class="${cls}">${text}</span>`;
+      const tsSpan = document.createElement("span");
+      tsSpan.className = "log-ts";
+      tsSpan.textContent = ts;
+      const msgSpan = document.createElement("span");
+      if (cls) msgSpan.className = cls;
+      msgSpan.textContent = text;
+      row.append(tsSpan, msgSpan);
       log.appendChild(row);
       log.scrollTop = log.scrollHeight;
     }

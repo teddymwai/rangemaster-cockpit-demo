@@ -19,6 +19,11 @@ BASE_DIR = Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
 CONFIG_DIR = BASE_DIR / "config"
 FIXTURES_DIR = BASE_DIR / "fixtures"
+MAX_BODY_BYTES = 1_048_576  # 1 MB
+
+
+class PayloadTooLargeError(ValueError):
+    """Raised when an HTTP request body exceeds MAX_BODY_BYTES."""
 
 # Load synthetic deployments
 try:
@@ -59,9 +64,14 @@ class RangeMasterHandler(SimpleHTTPRequestHandler):
     def _body(self) -> dict:
         try:
             length = int(self.headers.get("Content-Length", 0))
-            if length <= 0:
-                return {}
-            raw = self.rfile.read(length)
+        except ValueError:
+            return {}
+        if length <= 0:
+            return {}
+        if length > MAX_BODY_BYTES:
+            raise PayloadTooLargeError(f"Request body exceeds {MAX_BODY_BYTES} bytes")
+        raw = self.rfile.read(min(length, MAX_BODY_BYTES))
+        try:
             return json.loads(raw.decode("utf-8"))
         except Exception:
             return {}
@@ -158,7 +168,10 @@ class RangeMasterHandler(SimpleHTTPRequestHandler):
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
-        body = self._body()
+        try:
+            body = self._body()
+        except PayloadTooLargeError as exc:
+            return self._json(413, {"error": str(exc)})
 
         if path == "/api/runs":
             selected = body.get("suites", list(SUITES.keys()))

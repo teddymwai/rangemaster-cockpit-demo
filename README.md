@@ -74,10 +74,14 @@ rangemaster-cockpit-public/
 │   ├── teams/TM-01_team_lifecycle.md
 │   └── infra/INF-01_cloud_stack_reachability.md
 ├── fixtures/                      # Synthetic test datasets
-│   ├── hars/sample_auth_wire.har  # Scrubbed HTTP Archive
 │   └── events/events.jsonl        # Recorded DAG execution stream
+├── reference/
+│   └── sanitized/
+│       └── sample_auth_wire.har   # Scrubbed HTTP Archive
 ├── lib/
 │   └── catalog.py                 # Canonical manifest & DAG resolver
+├── tests/
+│   └── test_mock_server.py        # Mock server contract & SEC-04 tests
 └── static/
     └── index.html                 # RangeMaster Cockpit Web Operator Console
 ```
